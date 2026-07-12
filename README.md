@@ -1,16 +1,16 @@
-## Hi there 👋
+# Ćao, ja sam Jaridic! 👋
 
-<!--
-**Jaridic/Jaridic** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Bavim se izradom modernih i funkcionalnih veb sajtova (Frontend & Backend).
 
-Here are some ideas to get you started:
+###  Tehnologije koje koristim:
+- **Frontend:** HTML5, CSS3, JavaScript (Vanilla JS)
+- **Backend:** PHP
+- **Baze podataka:** SQL (MySQL)
+- **Razmena podataka:** JSON
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+###  Šta mogu da uradim za vas:
+- Izrada kompletnih sajtova od nule (custom rešenja)
+- Povezivanje sajtova sa bazama podataka (forme, registracija korisnika, CMS)
+- Prilagođavanje sajtova za mobilne telefone (Responsive dizajn)
+
+ Kako da me kontaktirate: jaridicfilip@gmail.com
