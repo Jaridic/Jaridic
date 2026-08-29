@@ -1,4 +1,4 @@
-# Ćao, ja sam Jaridic! 👋
+# Ćao, ja sam Filip! 👋
 
 Bavim se izradom modernih i funkcionalnih veb sajtova (Frontend & Backend).
 
